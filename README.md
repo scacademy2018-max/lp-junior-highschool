@@ -1,0 +1,1 @@
+# lp-junior-highschool
